@@ -61,10 +61,7 @@ It takes care of everything at the counter, from taking an order to printing the
 | Sales reports and shift review | ❌ | ✅ |
 
 ---
-<br/>
 
-<img src="/tech-stack.svg" alt="Munafa POS Tech Stack" width="100%" />
-<br/>
 
 ##  Workflow
 
