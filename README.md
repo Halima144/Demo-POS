@@ -24,7 +24,7 @@
 
 ##  Overview
 
-**Munafa-POS** is an offline desktop Point of Sale application built for Pizza Cafe & Restaurant.
+**Munafa-POS** is a desktop Point of Sale application built for Pizza Cafe & Restaurant.
 
 It takes care of everything at the counter, from taking an order to printing the receipt and closing the cashier's shift. It also gives the owner an admin dashboard to manage the menu, staff, customers, suppliers and purchases, all inside one installable app that needs no internet connection.
 
@@ -61,6 +61,10 @@ It takes care of everything at the counter, from taking an order to printing the
 | Sales reports and shift review | ❌ | ✅ |
 
 ---
+<br/>
+
+<img src="/tech-stack.svg" alt="Munafa POS Tech Stack" width="100%" />
+<br/>
 
 ##  Workflow
 
@@ -241,6 +245,22 @@ Pizza-Cafe-POS/
 
 ---
 
+---
+
+## Note
+
+This repository contains a demo version of Munafa POS, created to showcase its features and functionality.
+
+For viewing the actual source code, please contact me:
+
+<p>
+  <a href="https://www.linkedin.com/in/syeda-halima-sadia/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:halimasa144@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 <div align="center">
 
 
