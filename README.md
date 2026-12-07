@@ -24,7 +24,7 @@
 
 ##  Overview
 
-**Munafa-POS** is an offline desktop Point of Sale application built for Sultan Pizza Cafe & BBQ.
+**Munafa-POS** is an offline desktop Point of Sale application built for Pizza Cafe & Restaurant.
 
 It takes care of everything at the counter, from taking an order to printing the receipt and closing the cashier's shift. It also gives the owner an admin dashboard to manage the menu, staff, customers, suppliers and purchases, all inside one installable app that needs no internet connection.
 
@@ -126,15 +126,15 @@ stateDiagram-v2
 
 <table>
   <tr>
-    <td align="center"><b>Login</b><br/><img src="screenshots/1.png" alt="Login" /></td>
-    <td align="center"><b>Register</b><br/><img src="screenshots/2.png" alt="Register" /></td>
+    <td align="center"><b>Login</b><br/><img src="/login.png" alt="Login" /></td>
+    <td align="center"><b>Register</b><br/><img src="/register.png" alt="Register" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Pending Orders</b><br/><img src="screenshots/4.png" alt="Pending Orders" /></td>
-    <td align="center"><b>Receipt</b><br/><img src="screenshots/6.png" alt="Receipt" /></td>
+    <td align="center"><b>Pending Orders</b><br/><img src="/pending.png" alt="Pending Orders" /></td>
+    <td align="center"><b>Receipt</b><br/><img src="/receipt.png" alt="Receipt" /></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><b>Shift</b><br/><img src="screenshots/7.png" alt="Shift" width="50%" /></td>
+    <td align="center" colspan="2"><b>Shift</b><br/><img src="/shift.png" alt="Shift" width="50%" /></td>
   </tr>
 </table>
 
@@ -142,11 +142,11 @@ stateDiagram-v2
 
 <table>
   <tr>
-    <td align="center" colspan="2"><b>Admin Dashboard</b><br/><img src="screenshots/8.png" alt="Admin Dashboard" width="70%" /></td>
+    <td align="center" colspan="2"><b>Admin Dashboard</b><br/><img src="/admindashboard.png" alt="Admin Dashboard" width="70%" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Menu Management</b><br/><img src="screenshots/10.png" alt="Menu Management" /></td>
-    <td align="center"><b>Staff Management</b><br/><img src="screenshots/11.png" alt="Staff Management" /></td>
+    <td align="center"><b>Menu Management</b><br/><img src="/menumanagement.png" alt="Menu Management" /></td>
+    <td align="center"><b>Staff Management</b><br/><img src="/staffmanagement.png" alt="Staff Management" /></td>
   </tr>
 </table>
 
@@ -157,15 +157,15 @@ stateDiagram-v2
 
 <table>
   <tr>
-    <td align="center"><b>Customers</b><br/><img src="screenshots/14.png" alt="Customers" /></td>
-    <td align="center"><b>Suppliers</b><br/><img src="screenshots/15.png" alt="Suppliers" /></td>
+    <td align="center"><b>Customers</b><br/><img src="/customer.png" alt="Customers" /></td>
+    <td align="center"><b>Suppliers</b><br/><img src="/supplier.png" alt="Suppliers" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Purchases</b><br/><img src="screenshots/16.png" alt="Purchases" /></td>
-    <td align="center"><b>Payments</b><br/><img src="screenshots/13.png" alt="Payments" /></td>
+    <td align="center"><b>Purchases</b><br/><img src="/purchases.png" alt="Purchases" /></td>
+    <td align="center"><b>Payments</b><br/><img src="/payment.png" alt="Payments" /></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><b>Shift Management</b><br/><img src="screenshots/17.png" alt="Shift Management" width="50%" /></td>
+    <td align="center" colspan="2"><b>Shift Management</b><br/><img src="/shiftmanagement.png" alt="Shift Management" width="50%" /></td>
   </tr>
 </table>
 
