@@ -158,6 +158,11 @@ stateDiagram-v2
 
 <table>
   <tr>
+     <tr>
+    <td align="center" colspan="2"><b>Shift Management</b><br/><img src="/shiftmanagement.png" alt="Shift Management" width="50%" /></td>
+    <td align="center"><b>Sales Report</b><br/><img src="/sales.png" alt="salesreport" /></td>
+  </tr>
+  <tr>
     <td align="center"><b>Customers</b><br/><img src="/customer.png" alt="Customers" /></td>
     <td align="center"><b>Suppliers</b><br/><img src="/supplier.png" alt="Suppliers" /></td>
   </tr>
@@ -165,9 +170,7 @@ stateDiagram-v2
     <td align="center"><b>Purchases</b><br/><img src="/purchases.png" alt="Purchases" /></td>
     <td align="center"><b>Payments</b><br/><img src="/payment.png" alt="Payments" /></td>
   </tr>
-  <tr>
-    <td align="center" colspan="2"><b>Shift Management</b><br/><img src="/shiftmanagement.png" alt="Shift Management" width="50%" /></td>
-  </tr>
+ 
 </table>
 
 </details>
