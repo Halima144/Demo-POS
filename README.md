@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/munafa-pos-banner.svg" alt="Pizza-Cafe-POS animated banner" width="100%" />
+<img src="/screenshots/munafa-pos-banner.svg" alt="Pizza-Cafe-POS animated banner" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1800&color=EA580C&center=true&vCenter=true&width=640&lines=Fast+order+taking+with+menu+and+cart;Payments%2C+receipts+and+shift+closing;Admin+dashboard+for+complete+control;Works+fully+offline" alt="Typing animation" />
 
@@ -34,16 +34,16 @@ It takes care of everything at the counter, from taking an order to printing the
 
 <table>
   <tr>
-    <td align="center" width="25%">⚡<br/><b>Fast Billing</b><br/><sub>Category menu, search and one-tap cart</sub></td>
-    <td align="center" width="25%">💳<br/><b>Flexible Payments</b><br/><sub>Cash, Card, Online, full or partial</sub></td>
-    <td align="center" width="25%">🧾<br/><b>Instant Receipts</b><br/><sub>Token number and itemised details</sub></td>
-    <td align="center" width="25%">📴<br/><b>100% Offline</b><br/><sub>No internet needed, local database</sub></td>
+    <td align="center" width="25%"><br/><b>Fast Billing</b><br/><sub>Category menu, search and one-tap cart</sub></td>
+    <td align="center" width="25%"><br/><b>Flexible Payments</b><br/><sub>Cash, Card, Online, full or partial</sub></td>
+    <td align="center" width="25%"><br/><b>Instant Receipts</b><br/><sub>Token number and itemised details</sub></td>
+    <td align="center" width="25%"><br/><b>100% Offline</b><br/><sub>No internet needed, local database</sub></td>
   </tr>
   <tr>
-    <td align="center">⏱️<br/><b>Shift Control</b><br/><sub>Opening cash to closing count</sub></td>
-    <td align="center">🔐<br/><b>Role Based</b><br/><sub>Separate Admin and Cashier access</sub></td>
-    <td align="center">🚚<br/><b>Back Office</b><br/><sub>Suppliers, purchases and payments</sub></td>
-    <td align="center">📊<br/><b>Business Insight</b><br/><sub>Sales and shift summaries</sub></td>
+    <td align="center"><br/><b>Shift Control</b><br/><sub>Opening cash to closing count</sub></td>
+    <td align="center"><br/><b>Role Based</b><br/><sub>Separate Admin and Cashier access</sub></td>
+    <td align="center"><br/><b>Back Office</b><br/><sub>Suppliers, purchases and payments</sub></td>
+    <td align="center"><br/><b>Business Insight</b><br/><sub>Sales and shift summaries</sub></td>
   </tr>
 </table>
 
@@ -127,15 +127,15 @@ stateDiagram-v2
 
 <table>
   <tr>
-    <td align="center"><b>Login</b><br/><img src="/login.png" alt="Login" /></td>
-    <td align="center"><b>Register</b><br/><img src="/register.png" alt="Register" /></td>
+    <td align="center"><b>Login</b><br/><img src="/screenshots/login.png" alt="Login" /></td>
+    <td align="center"><b>Register</b><br/><img src="/screenshots/register.png" alt="Register" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Pending Orders</b><br/><img src="/pending.png" alt="Pending Orders" /></td>
-    <td align="center"><b>Receipt</b><br/><img src="/receipt.png" alt="Receipt" /></td>
+    <td align="center"><b>Pending Orders</b><br/><img src="/screenshots/pending.png" alt="Pending Orders" /></td>
+    <td align="center"><b>Receipt</b><br/><img src="/screenshots/receipt.png" alt="Receipt" /></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><b>Shift</b><br/><img src="/shift.png" alt="Shift" width="50%" /></td>
+    <td align="center" colspan="2"><b>Shift</b><br/><img src="/screenshots/shift.png" alt="Shift" width="50%" /></td>
   </tr>
 </table>
 
@@ -143,11 +143,11 @@ stateDiagram-v2
 
 <table>
   <tr>
-    <td align="center" colspan="2"><b>Admin Dashboard</b><br/><img src="/admindashboard.png" alt="Admin Dashboard" width="70%" /></td>
+    <td align="center" colspan="2"><b>Admin Dashboard</b><br/><img src="/screenshots/admindashboard.png" alt="Admin Dashboard" width="70%" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Menu Management</b><br/><img src="/menumanagement.png" alt="Menu Management" /></td>
-    <td align="center"><b>Staff Management</b><br/><img src="/staffmanagement.png" alt="Staff Management" /></td>
+    <td align="center"><b>Menu Management</b><br/><img src="/screenshots/menumanagement.png" alt="Menu Management" /></td>
+    <td align="center"><b>Staff Management</b><br/><img src="/screenshots/staffmanagement.png" alt="Staff Management" /></td>
   </tr>
 </table>
 
@@ -159,18 +159,18 @@ stateDiagram-v2
 <table>
   <tr>
    <tr>
-    <td align="center"><b>Customers</b><br/><img src="/customer.png" alt="Customers" /></td>
-    <td align="center"><b>Suppliers</b><br/><img src="/supplier.png" alt="Suppliers" /></td>
+    <td align="center"><b>Customers</b><br/><img src="/screenshots/customer.png" alt="Customers" /></td>
+    <td align="center"><b>Suppliers</b><br/><img src="/screenshots/supplier.png" alt="Suppliers" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Purchases</b><br/><img src="/purchases.png" alt="Purchases" /></td>
-    <td align="center"><b>Payments</b><br/><img src="/payment.png" alt="Payments" /></td>
+    <td align="center"><b>Purchases</b><br/><img src="/screenshots/purchases.png" alt="Purchases" /></td>
+    <td align="center"><b>Payments</b><br/><img src="/screenshots/payment.png" alt="Payments" /></td>
   </tr>
 </tr>
   <tr>
       <tr>
-    <td align="center" colspan="2"><b>Shift Management</b><br/><img src="/shiftmanagement.png" alt="Shift Management" width="50%" /></td>
-        <tr> <td align="center"><b>Sales Report</b><br/><img src="/sales.png" alt="salesreport" /></td></tr>
+    <td align="center" colspan="2"><b>Shift Management</b><br/><img src="/screenshots/shiftmanagement.png" alt="Shift Management" width="50%" /></td>
+        <tr> <td align="center"><b>Sales Report</b><br/><img src="/screenshots/sales.png" alt="salesreport" /></td></tr>
   </tr>
   </tr>
 </table>
@@ -225,7 +225,7 @@ npm start
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 Pizza-Cafe-POS/
@@ -238,7 +238,7 @@ Pizza-Cafe-POS/
 
 ---
 
-## 🛣️ Roadmap
+##  Roadmap
 
 - [ ] Detailed sales reports with charts and export
 - [ ] Kitchen order ticket (KOT) printing
